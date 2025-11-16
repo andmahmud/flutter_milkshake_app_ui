@@ -124,7 +124,7 @@ class MilkshakeBackground extends StatelessWidget {
           end: Alignment.bottomCenter,
           colors: [
             Colors.white, // top
-            color.withOpacity(0.4), // middle
+            color.withValues(alpha: 0.4), // middle
             Colors.white, // bottom
           ],
         ),
@@ -153,7 +153,7 @@ class PromoCard extends StatelessWidget {
             gradient: LinearGradient(
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
-              colors: [color.withOpacity(0.3), color],
+              colors: [color.withValues(alpha: 0.3), color],
             ),
           ),
           child: Column(

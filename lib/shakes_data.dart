@@ -1,6 +1,5 @@
 import 'package:flutter/rendering.dart';
 
-/// Model class for a milkshake item
 class MilkShakeModel {
   final String image;
   final String name;
